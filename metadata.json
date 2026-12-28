@@ -1,0 +1,8 @@
+{
+  "name": "APK Modder Pro (AI Enhanced)",
+  "description": "A professional-grade Android reverse engineering dashboard. Simulates Apktool 2.12.x, Baksmali, and Ghidra workflows with real-time Gemini AI code analysis and patching assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
